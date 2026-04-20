@@ -5,7 +5,7 @@ using namespace std;
 
 
 
-// --- 1.Car ---
+
 class Car {
 protected:
     string brand;
@@ -27,7 +27,7 @@ public:
 
 
 
-// --- 2.SportCar ---
+
 class SportCar : public Car {
 protected:
     string model;
@@ -41,7 +41,7 @@ public:
 
 
 
-// --- 3.SuperSportCar ---
+
 class SuperSportCar : public SportCar {
 public:
     SuperSportCar(string b, int p, int s, string m);
@@ -53,7 +53,7 @@ public:
 
 
 
-// --- 4.FamilyCar ---
+
 class FamilyCar : public Car {
 public:
     FamilyCar(string b, int p, int s);
@@ -64,7 +64,7 @@ public:
 
 
 
-// --- 5.ElectricCar ---
+
 class ElectricCar : public Car {
 public:
     ElectricCar(string b, int p, int s);
