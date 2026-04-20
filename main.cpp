@@ -1,24 +1,9 @@
-#include <iostream>
-#include "Dichotomy.h"
-
-using namespace std;
+#include "Car.h"
 
 int main() {
 
-    double a = 0.4;
-    double b = 1.0;
-    double eps = 0.0001;
-
-    Dichotomy* obj = new Dichotomy();
-
-    obj->setA(a);
-    obj->setB(b);
-    obj->setEps(eps);
-
-    cout << "Dichotomy method: " << obj->solveDichotomy() << endl;
-    cout << "Newton method: " << obj->solveNewton() << endl;
-
-    delete obj;
+    SportCar car("Ferrari", 150000, 320, "F8");
+    car.show();
 
     return 0;
 }
