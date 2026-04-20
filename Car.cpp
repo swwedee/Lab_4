@@ -1,6 +1,6 @@
 #include "Car.h"
 
-// --- Car ---
+
 Car::Car() {
     brand = "Unknown";
     price = 0;
@@ -29,7 +29,7 @@ void Car::show() {
          << ", Speed: " << speed << endl;
 }
 
-// --- SportCar ---
+
 SportCar::SportCar(string b, int p, int s, string m)
     : Car(b, p, s) {
     model = m;
@@ -41,7 +41,7 @@ void SportCar::show() {
     cout << "This is a fast sport car. Model: " << model << endl;
 }
 
-// --- SuperSportCar ---
+
 SuperSportCar::SuperSportCar(string b, int p, int s, string m)
     : SportCar(b, p, s, m) {}
 
@@ -50,7 +50,7 @@ void SuperSportCar::show() {
     cout << "This is SUPER fast sport car!" << endl;
 }
 
-// --- FamilyCar ---
+
 FamilyCar::FamilyCar(string b, int p, int s)
     : Car(b, p, s) {}
 
@@ -60,7 +60,7 @@ void FamilyCar::show() {
     cout << "This is a comfortable family car." << endl;
 }
 
-// --- ElectricCar ---
+
 ElectricCar::ElectricCar(string b, int p, int s)
     : Car(b, p, s) {}
 
